@@ -132,6 +132,7 @@ switchTheme() {
 ```text
 enterprise-design-system-angular/
 ├── .storybook/              # Storybook configuration and branding
+├── templates/               # Reference Angular apps
 ├── src/
 │   ├── lib/
 │   │   ├── components/      # Angular components
@@ -146,6 +147,17 @@ enterprise-design-system-angular/
 ├── ng-package.json
 └── RELEASE_NOTES.md
 ```
+
+## Reference templates
+
+Example Angular apps that consume this library live under [`templates/`](templates/):
+
+| Folder | What it shows |
+| --- | --- |
+| [`templates/ai-agent-ops-console`](templates/ai-agent-ops-console/) | Agent ops console (fleet, runs, tools) |
+| [`templates/ai-content-studio`](templates/ai-content-studio/) | Content studio (drafts, approvals, brand voice) |
+
+The full public set of demos is in [enterprise-angular-free-ai-web-templates](https://github.com/poluru-labs/enterprise-angular-free-ai-web-templates) (50 standalone apps).
 
 ## Publishing
 
